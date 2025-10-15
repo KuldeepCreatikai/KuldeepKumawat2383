@@ -24,3 +24,15 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+.icon-spin {
+  display: inline-block;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+  transform-origin: center;
+}
+
+.icon-spin:hover {
+  transform: rotateY(180deg);
+}
